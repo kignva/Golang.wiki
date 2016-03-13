@@ -16,6 +16,6 @@ func main() {
 
 To run enter the following command
 
-'''
+```
   #go run hello.go
-'''
+```
